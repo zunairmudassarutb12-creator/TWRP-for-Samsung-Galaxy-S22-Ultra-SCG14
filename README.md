@@ -22,7 +22,7 @@ This is an independent development project and is not affiliated with or endorse
 
 The recovery image is currently untested. Successful compilation does not guarantee that it will boot or function correctly on the target device. Do not flash or use this image until its compatibility and functionality have been properly verified.
 
-I am not held responsible for any bricked, broken, unrecoverable, or damaged devices.
+This software is provided "AS IS", without warranties or guarantees of any kind. Users are responsible for understanding the risks associated with experimental recovery software.
 
 By downloading my file, You agree to these terms and are hereby responsible for your own devices.
 
@@ -32,8 +32,8 @@ Developer: Krystal/zunairmudassarutb12-creator
 
 HEADS UP!!!:
 
-This project was helped with the use of AI, DeepSeek™, I will repeat myself, Please do not rely on this as a daily-driver OR expect it to be working, and stable.
+Development was assisted by DeepSeek AI. AI-generated guidance was used during parts of the development process. All generated outputs should be independently reviewed and verified.
 
-Enjoy, And i love you all!
+Anyways, Enjoy. And i love you all!
 
 Mwah!
