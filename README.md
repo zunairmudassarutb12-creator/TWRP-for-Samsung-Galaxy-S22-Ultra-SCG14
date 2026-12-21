@@ -6,7 +6,7 @@ This project aims to bring a device-specific custom recovery environment to the 
 
 The recovery image was built using a custom development environment under Windows Subsystem for Linux (WSL), alongside a personally developed Python-based device tree extraction script.
 
-Project status:
+# Project status:
 
 - Build: Successfully compiled
 - Device: Samsung Galaxy S22 Ultra (SCG14)
@@ -16,24 +16,37 @@ Project status:
 - Hardware compatibility: Not yet verified
 - Public testing: Not yet available
 
-Important notice:
+# Important notice:
 
 This is an independent development project and is not affiliated with or endorsed by Team Win Recovery Project, Samsung, or any related organization.
 
 The recovery image is currently untested. Successful compilation does not guarantee that it will boot or function correctly on the target device. Do not flash or use this image until its compatibility and functionality have been properly verified.
 
-This software is provided "AS IS", without warranties or guarantees of any kind. Users are responsible for understanding the risks associated with experimental recovery software.
+# Disclaimer & Liability
 
-By downloading my file, You agree to these terms and are hereby responsible for your own devices.
+This software is provided "AS IS", without warranties or guarantees of any kind, express or implied.
+
+This is an experimental, unofficial and untested software project. No guarantee is made regarding its functionality, compatibility, reliability or safety.
+
+By downloading or using this software, you acknowledge that:
+
+- You understand that the software is experimental and untested.
+- You are responsible for determining whether it is suitable for your device.
+- You assume the risks associated with modifying your device.
+- You should not use this software on a device you cannot afford to lose access to.
+
+The developer makes no guarantee that this software will work as intended.
+
+Nothing in this disclaimer excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
 
 Development notes, build information, device-specific documentation, and future updates will be published here as the project progresses.
 
 Developer: Krystal/zunairmudassarutb12-creator
 
-HEADS UP!!!:
+# HEADS UP!!!:
 
 Development was assisted by DeepSeek AI. AI-generated guidance was used during parts of the development process. All generated outputs should be independently reviewed and verified.
 
 Anyways, Enjoy. And i love you all!
 
-Mwah!
+# Mwah!
