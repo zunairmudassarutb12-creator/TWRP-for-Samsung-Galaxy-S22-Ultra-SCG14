@@ -22,6 +22,18 @@ This is an independent development project and is not affiliated with or endorse
 
 The recovery image is currently untested. Successful compilation does not guarantee that it will boot or function correctly on the target device. Do not flash or use this image until its compatibility and functionality have been properly verified.
 
+I am not held responsible for any bricked, broken, unrecoverable, or damaged devices.
+
+By downloading my file, You agree to these terms and are hereby responsible for your own devices.
+
 Development notes, build information, device-specific documentation, and future updates will be published here as the project progresses.
 
-Developer: zunairmudass arub12-creator
+Developer: Krystal/zunairmudassarutb12-creator
+
+HEADS UP!!!:
+
+This project was helped with the use of AI, DeepSeek™, I will repeat myself, Please do not rely on this as a daily-driver OR expect it to be working, and stable.
+
+Enjoy, And i love you all!
+
+Mwah!
