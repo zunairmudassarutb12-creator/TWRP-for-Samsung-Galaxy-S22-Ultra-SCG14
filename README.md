@@ -1,4 +1,4 @@
-### TWRP for Samsung Galaxy S22 Ultra SCG14
+# TWRP for Samsung Galaxy S22 Ultra SCG14
 
 An unofficial little Android development project, built with curiosity, patience, and plenty of enthusiasm.
 
@@ -12,7 +12,7 @@ What started as a little curiosity about Android internals gradually turned into
 
 And now, I'm excited to share a little piece of it with you.
 
-### Project Status
+# Project Status
 
 - Build: Successfully compiled
 - Device: Samsung Galaxy S22 Ultra (SCG14)
@@ -22,7 +22,7 @@ And now, I'm excited to share a little piece of it with you.
 - Hardware compatibility: Not yet verified
 - Public testing: Not yet available
 
-### About This Project
+# About This Project
 
 The recovery image was built using a custom development environment under Windows Subsystem for Linux (WSL), alongside a personally developed Python-based device tree extraction script.
 
@@ -42,11 +42,11 @@ Please don't flash or use this image until its compatibility and functionality h
 
 experimenting with an unfinished build!
 
-### a little step-by-step guide (that should work!)
+# a little step-by-step guide (that should work!)
 
 before we dive in, take a deep breath. you are about to do something very cool, but lets be super clear about one thing first:
 
-### please read this first!
+# please read this first!
 
 this tutorial is based on the standard recovery flashing flow for snapdragon s22 ultra devices, adapted for our experimental scg14 build.
 
@@ -54,7 +54,7 @@ the recovery image in this repository is still untested, and i havent been able 
 
 do not flash this if your phone is your daily driver, or if you cannot afford to lose access to it. you are responsible for your own device. if you are curious and patient, reading this guide is great! if you are thinking of actually flashing, please wait until a tester confirms it boots. your devices safety is worth way more than a risky experiment.
 
-### prerequisites (the boring but important stuff)
+# prerequisites (the boring but important stuff)
 
 - a windows pc (since i built this using wsl, odin is the natural flashing tool for you)
 - odin3 (the standard samsung flashing utility)
@@ -63,7 +63,7 @@ do not flash this if your phone is your daily driver, or if you cannot afford to
 - oem unlock enabled in developer options, and verified in download mode
 - a full backup of everything you care about (unlocking the bootloader wipes your data)
 
-### step-by-step
+# step-by-step
 
 # step 1: convert the image for odin
 odin expects a .tar archive. on linux/wsl, you can do:
@@ -72,25 +72,25 @@ tar -cvf recovery.tar recovery.img
 
 (if you are on windows, 7-zip can create a .tar archive too.)
 
-# step 2: unlock the bootloader
+## step 2: unlock the bootloader
 reboot into download mode (power + volume down + usb cable). on the warning screen, long-press volume up to confirm the unlock. your device will factory reset. let it boot back into one ui once, then power off again.
 
-# step 3: flash the recovery
+## step 3: flash the recovery
 open odin, put your phone back in download mode, and connect it. load recovery.tar into the ap slot. uncheck auto reboot. hit start. wait for the pass! message.
 
-# step 4: boot directly into recovery
+## step 4: boot directly into recovery
 this is the crucial part - do not let the phone boot normally, or one ui may overwrite your recovery. immediately after the odin pass, hold power + volume up until the twrp splash screen appears.
 
-# step 5: what to check when you are in
+## step 5: what to check when you are in
 if it boots, look for:
 - does the twrp interface appear clearly?
 - can you mount /data?
 - does the partition list in recovery.fstab make sense for scg14?
 
-step 6: if something goes wrong
+## step 6: if something goes wrong
 if it bootloops or gets stuck, dont panic! boot back into download mode and re-flash your stock firmware from the prerequisite list. thats your safety net.
 
-### Disclaimer & Liability
+# Disclaimer & Liability
 
 This software is provided "AS IS", without warranties or guarantees of any kind, express or implied.
 
@@ -105,9 +105,15 @@ By downloading or using this software, you acknowledge that:
 
 The developer makes no guarantee that this software will work as intended.
 
+Nor does the developer promise that the software is free of corruption or damage in any form.
+
+I highly suggest you check the sha-256 checksum via 'checksums.txt' to match up with the recovery.img.
+
+I also highly suggest you conduct this test on a spare/unused phone. Do NOT Use this software for a Daily-Driver, The developer has warned you.
+
 Nothing in this disclaimer excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
 
-### Development & Acknowledgements
+# Development & Acknowledgements
 
 A little appreciation goes a long way!
 
@@ -119,7 +125,7 @@ Special thanks to the open-source Android development community, Team Win, and a
 
 Your contributions make projects like this possible!
 
-### Future Development
+# Future Development
 
 There's still plenty I'd love to explore, and hopefully this little project will continue growing.
 
@@ -134,7 +140,7 @@ Some future development goals include:
 
 These are development goals, not confirmed features or capabilities.
 
-### About the Developer
+# About the Developer
 
 Krystal
 
@@ -144,7 +150,7 @@ An independent Android enthusiast with a love for tinkering with devices, explor
 
 Always learning, always experimenting, and always curious.
 
-### A Little Message Before You Go
+# A Little Message Before You Go
 
 Awwwh, you've made it all the way down here!
 
