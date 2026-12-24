@@ -72,6 +72,8 @@ and make sure to save both files somewhere safe like your Downloads folder or yo
 
 ## step 0.5: verify the download
 
+first, make sure recovery.img and checksums.txt are in the same folder. then open powershell (or wsl/terminal) directly in that folder. on windows you can right-click inside the folder and pick "open in terminal", or hold shift and right-click the empty space and pick "open powershell window here". if you are using wsl, cd to the windows path like /mnt/c/users/yourname/downloads first.
+
 before you trust anything, compare the sha-256 of your downloaded file against checksums.txt. if they dont match, the file is corrupted or tampered with - do not use it.
 
 on linux or wsl:
@@ -84,7 +86,7 @@ on windows powershell:
 Get-FileHash recovery.img -Algorithm SHA256
 type checksums.txt
 
-the hash printed by your tool should match the one in checksums.txt exactly. note that powershell prints uppercase and linux prints lowercase, so ignore case when comparing. if you only downloaded checksums.txt, the command should also match the hash listed inside it.
+the hash printed by your tool should match the one in checksums.txt exactly. note that powershell prints uppercase and linux prints lowercase, so ignore case when comparing.
 
 ## Step 1: convert the image for odin
 odin expects a .tar archive. on linux/wsl, you can do:
