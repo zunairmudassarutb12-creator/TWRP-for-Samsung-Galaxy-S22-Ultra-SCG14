@@ -26,6 +26,10 @@ i used magiskboot to unpack the image and cpio to extract the ramdisk, then look
 - **decryption**: the fstab lists fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized for /data. whether that matches the actual encryption setup on one ui 7.0 for scg14 is unknown until tested.
 - **hardware compatibility**: touch, display, storage, and any samsung-specific recovery behavior have not been verified.
 
+## what is missing (and why)
+
+- no recovery.log yet. this file is generated at runtime when twrp actually boots. since boot is unverified, there is no log to include. once someone tests it, the recovery.log from /tmp/ will be the single most useful piece of feedback.
+
 ## bottom line
 
 the build contains a genuine arm64 twrp recovery binary, the complete twrp interface assets, and correct scg14 device identity. the partition table is plausible but unverified, and boot behavior is still completely untested.
