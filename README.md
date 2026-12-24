@@ -66,7 +66,9 @@ do not flash this if your phone is your daily driver, or if you cannot afford to
 ## Step 0: download the image
 you can download it via [this direct link!](https://github.com/zunairmudassarutb12-creator/TWRP-for-Samsung-Galaxy-S22-Ultra-SCG14/releases/download/v0.1.0-untested/recovery.img)
 
-and make sure to save it somewhere safe like your Downloads folder or your Desktop!
+once downloaded, check it against [checksums.txt](https://github.com/zunairmudassarutb12-creator/TWRP-for-Samsung-Galaxy-S22-Ultra-SCG14/releases/download/v0.1.0-untested/checksums.txt) before doing anything else.
+
+and make sure to save both files somewhere safe like your Downloads folder or your Desktop!
 
 ## Step 1: convert the image for odin
 odin expects a .tar archive. on linux/wsl, you can do:
