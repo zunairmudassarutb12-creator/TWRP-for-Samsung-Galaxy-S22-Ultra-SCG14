@@ -5,7 +5,7 @@
 > **Build:** Unofficial TWRP · Android 12 base · eng build
 > **Verification:** Statically inspected — boot unverified
 
-## contents
+## Contents
 
 - [Project Status](#project-status)
 - [About This Project](#about-this-project)
