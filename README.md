@@ -46,7 +46,7 @@ experimenting with an unfinished build!
 
 before we dive in, take a deep breath. you are about to do something very cool, but lets be super clear about one thing first:
 
-# please read this first!
+## please read this first!
 
 this tutorial is based on the standard recovery flashing flow for snapdragon s22 ultra devices, adapted for our experimental scg14 build.
 
@@ -65,7 +65,7 @@ do not flash this if your phone is your daily driver, or if you cannot afford to
 
 # step-by-step
 
-# step 1: convert the image for odin
+## step 1: convert the image for odin
 odin expects a .tar archive. on linux/wsl, you can do:
 
 tar -cvf recovery.tar recovery.img
