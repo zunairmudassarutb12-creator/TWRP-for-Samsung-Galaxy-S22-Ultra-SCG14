@@ -110,7 +110,7 @@ The developer makes no guarantee that this software will work as intended.
 
 And I can't promise the file is free of corruption or damage either.
 
-I highly suggest you check the sha-256 checksum via [checksums.txt](https://raw.githubusercontent.com/zunairmudassarutb12-creator/TWRP-for-Samsung-Galaxy-S22-Ultra-SCG14/main/checksums.txt) to match up with the recovery.img.
+I highly suggest you check the sha-256 checksum via [checksums.txt](https://github.com/zunairmudassarutb12-creator/TWRP-for-Samsung-Galaxy-S22-Ultra-SCG14/releases/download/v0.1.0-untested/checksums.txt) to match up with the recovery.img.
 
 I also highly suggest you conduct this test on a spare/unused phone. Please don't use this on your daily driver. I warned you.
 
