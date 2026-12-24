@@ -70,6 +70,22 @@ once downloaded, check it against [checksums.txt](https://github.com/zunairmudas
 
 and make sure to save both files somewhere safe like your Downloads folder or your Desktop!
 
+## step 0.5: verify the download
+
+before you trust anything, compare the sha-256 of your downloaded file against checksums.txt. if they dont match, the file is corrupted or tampered with - do not use it.
+
+on linux or wsl:
+
+sha256sum recovery.img
+cat checksums.txt
+
+on windows powershell:
+
+Get-FileHash recovery.img -Algorithm SHA256
+type checksums.txt
+
+the hash printed by your tool should match the one in checksums.txt exactly. note that powershell prints uppercase and linux prints lowercase, so ignore case when comparing. if you only downloaded checksums.txt, the command should also match the hash listed inside it.
+
 ## Step 1: convert the image for odin
 odin expects a .tar archive. on linux/wsl, you can do:
 
