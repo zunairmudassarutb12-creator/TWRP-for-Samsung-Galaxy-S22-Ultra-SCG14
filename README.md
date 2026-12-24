@@ -5,6 +5,18 @@
 > **Build:** Unofficial TWRP · Android 12 base · eng build
 > **Verification:** Statically inspected — boot unverified
 
+## contents
+
+- [Project Status](#project-status)
+- [About This Project](#about-this-project)
+- [tools Used](#tools-used-for-this-project)
+- [A Little Heads-Up](#a-little-heads-up)
+- [Step-By-Step Guide](#a-little-step-by-step-guide-that-should-work)
+- [Disclaimer & Liability](#disclaimer--liability)
+- [Development & Acknowledgements](#development--acknowledgements)
+- [Future Development](#future-development)
+- [About The Developer](#about-the-developer)
+
 An unofficial little Android development project, built with curiosity, patience, and plenty of enthusiasm.
 
 Hiii, and welcome!
@@ -26,18 +38,6 @@ And now, I'm excited to share a little piece of it with you.
 - Boot testing: Not yet verified
 - Hardware compatibility: Not yet verified
 - Public testing: Not yet available
-
-## Contents
-
-- [project status](#project-status)
-- [about this project](#about-this-project)
-- [tools used](#tools-used-for-this-project)
-- [a little heads-up](#a-little-heads-up)
-- [step-by-step guide](#a-little-step-by-step-guide-that-should-work)
-- [disclaimer & liability](#disclaimer--liability)
-- [development & acknowledgements](#development--acknowledgements)
-- [future development](#future-development)
-- [about the developer](#about-the-developer)
 
 # About This Project
 
