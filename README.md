@@ -26,21 +26,19 @@ And now, I'm excited to share a little piece of it with you.
 
 The recovery image was built using a custom development environment under Windows Subsystem for Linux (WSL), alongside a personally developed Python-based device tree extraction script.
 
-The goal is to explore device compatibility, recovery functionality, partition handling, and the possibility of future community development.
+The goal is to explore what SCG14 can handle, how recovery behaves on it, and maybe help future community development along the way.
 
-I'm still learning, experimenting, figuring things out, and occasionally getting myself into rather complicated technical situations. But that's part of the fun!
+I'm still learning, still experimenting, still figuring things out, and occasionally getting myself into rather complicated technical situations. But that's part of the fun!
 
 # A Little Heads-Up!
 
 This is an independent development project and is not affiliated with, endorsed by, or officially supported by Team Win Recovery Project, Samsung, or any related organization.
 
-The recovery image is currently UNTESTED.
+The recovery image is currently untested.
 
-A successful compilation does not guarantee that it will boot or function correctly on the intended device.
+Just because it compiled doesn't mean it will actually boot or work properly on your device.
 
-Please don't flash or use this image until its compatibility and functionality have been properly verified. Your device's safety matters much more than 
-
-experimenting with an unfinished build!
+Please don't flash this until someone has actually confirmed it boots and works properly. Your device's safety matters much more than experimenting with an unfinished build!
 
 # a little step-by-step guide (that should work!)
 
@@ -105,11 +103,11 @@ By downloading or using this software, you acknowledge that:
 
 The developer makes no guarantee that this software will work as intended.
 
-Nor does the developer promise that the software is free of corruption or damage in any form.
+And I can't promise the file is free of corruption or damage either.
 
 I highly suggest you check the sha-256 checksum via 'checksums.txt' to match up with the recovery.img.
 
-I also highly suggest you conduct this test on a spare/unused phone. Do NOT Use this software for a Daily-Driver, The developer has warned you.
+I also highly suggest you conduct this test on a spare/unused phone. Please don't use this on your daily driver. I warned you.
 
 Nothing in this disclaimer excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
 
@@ -123,7 +121,7 @@ AI-generated outputs and technical suggestions should always be independently re
 
 Special thanks to the open-source Android development community, Team Win, and all the lovely developers who share their knowledge, tools, documentation, and hard work.
 
-Your contributions make projects like this possible!
+You all make projects like this possible!
 
 # Future Development
 
@@ -148,7 +146,7 @@ GitHub: "@zunairmudassarutb12-creator" (https://github.com/zunairmudassarutb12-c
 
 An independent Android enthusiast with a love for tinkering with devices, exploring software, learning about Android internals, and occasionally getting a little too ambitious with technical projects.
 
-Always learning, always experimenting, and always curious.
+Always learning, always experimenting, always a little too curious.
 
 # A Little Message Before You Go
 
