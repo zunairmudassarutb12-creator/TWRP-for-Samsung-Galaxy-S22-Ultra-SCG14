@@ -88,6 +88,19 @@ type checksums.txt
 
 the hash printed by your tool should match the one in checksums.txt exactly. note that powershell prints uppercase and linux prints lowercase, so ignore case when comparing.
 
+It should look like thissss:
+
+PS C:\Users\Krystal\desktop\TWRP-SCG14> Get-FileHash recovery.img -Algorithm SHA256
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          0BD080BA7431FD1F5C45FAE07699DD5681C1AC8F1A93937EDD05FBDBB50A8F1F       C:\Users\Krystal\desktop\TWRP...
+
+
+PS C:\Users\Krystal\desktop\TWRP-SCG14> type checksums.txt
+0bd080ba7431fd1f5c45fae07699dd5681c1ac8f1a93937edd05fbdbb50a8f1f  recovery.img
+PS C:\Users\Krystal\desktop\TWRP-SCG14>
+
 ## Step 1: convert the image for odin
 odin expects a .tar archive. on linux/wsl, you can do:
 
@@ -175,7 +188,7 @@ Always learning, always experimenting, always a little too curious.
 
 # A Little Message Before You Go
 
-Awwwh, you've made it all the way down here!
+Aw, you've made it all the way down here!
 
 Thank you so much for taking an interest in my little project. Whether you're an experienced Android developer, a fellow enthusiast, or someone who simply stumbled across this repository, I genuinely appreciate you being here.
 
@@ -188,5 +201,3 @@ Thank you for reading, and thank you for supporting independent development.
 With lots of love,
 
 Krystal
-
-Mwah!
