@@ -26,6 +26,18 @@ i used magiskboot to unpack the image and cpio to extract the ramdisk, then look
 - **decryption**: the fstab lists fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized for /data. whether that matches the actual encryption setup on one ui 7.0 for scg14 is unknown until tested.
 - **hardware compatibility**: touch, display, storage, and any samsung-specific recovery behavior have not been verified.
 
+## decryption notes
+
+the fstab lists fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized for /data. whether this matches the actual encryption setup on one ui 7.0 for scg14 is unknown. the keymaster hal version and crypto blob dependency chain have not been audited.
+
+## fstab provenance
+
+the block device names in system/etc/recovery.fstab (sda40 for /data, sda23 for /metadata, sda32 for /cache) were [extracted from stock scg14 firmware / inferred from a similar device / not yet verified against stock]. if they don't match the actual scg14 partition layout, mounts will fail or point at the wrong partition.
+
+## known gap: init hook parity
+
+the stock scg14 init scripts in vendor/etc/init/ may contain hardware bring-up actions (regulator enables, touchscreen wake, firmware mounts) that twrp's generic init does not replicate. this has not been audited yet. if touch, display, or storage fail on a real device, this is the first place to look.
+
 ## what is missing (and why)
 
 - no recovery.log yet. this file is generated at runtime when twrp actually boots. since boot is unverified, there is no log to include. once someone tests it, the recovery.log from /tmp/ will be the single most useful piece of feedback.
@@ -35,3 +47,14 @@ i used magiskboot to unpack the image and cpio to extract the ramdisk, then look
 the build contains a genuine arm64 twrp recovery binary, the complete twrp interface assets, and correct scg14 device identity. the partition table is plausible but unverified, and boot behavior is still completely untested.
 
 please treat this as a build artifact and reference, not a working recovery, until someone with a spare scg14 verifies it on real hardware.
+
+## if you test this
+
+please capture:
+- a photo or screenshot of the twrp splash screen if it appears
+- /tmp/recovery.log from inside twrp (adb pull /tmp/recovery.log)
+- whether /data mounts (twrp > mount > data)
+- whether touch works
+- whether the partition list in twrp matches what you expect for scg14
+
+even a "it bootlooped immediately" report is useful. the recovery.log from a failed boot is often more informative than a successful one.
