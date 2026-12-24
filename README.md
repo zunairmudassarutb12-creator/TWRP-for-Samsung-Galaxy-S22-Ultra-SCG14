@@ -1,11 +1,5 @@
 # TWRP for Samsung Galaxy S22 Ultra SCG14
 
-![status](https://img.shields.io/badge/status-experimental-orange)
-![device](https://img.shields.io/badge/device-SCG14-blue)
-![base](https://img.shields.io/badge/base-Android%2012-green)
-![verified](https://img.shields.io/badge/boot-untested-red)
-![license](https://img.shields.io/badge/license-MIT-lightgrey)
-
 > **Status:** Experimental · Untested · Not for daily use
 > **Device:** Samsung Galaxy S22 Ultra (SCG14 / Snapdragon 8 Gen 1)
 > **Build:** Unofficial TWRP · Android 12 base · eng build
@@ -32,6 +26,18 @@ And now, I'm excited to share a little piece of it with you.
 - Boot testing: Not yet verified
 - Hardware compatibility: Not yet verified
 - Public testing: Not yet available
+
+## Contents
+
+- [project status](#project-status)
+- [about this project](#about-this-project)
+- [tools used](#tools-used-for-this-project)
+- [a little heads-up](#a-little-heads-up)
+- [step-by-step guide](#a-little-step-by-step-guide-that-should-work)
+- [disclaimer & liability](#disclaimer--liability)
+- [development & acknowledgements](#development--acknowledgements)
+- [future development](#future-development)
+- [about the developer](#about-the-developer)
 
 # About This Project
 
