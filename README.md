@@ -1,5 +1,10 @@
 # TWRP for Samsung Galaxy S22 Ultra SCG14
 
+> **Status:** Experimental · Untested · Not for daily use
+> **Device:** Samsung Galaxy S22 Ultra (SCG14 / Snapdragon 8 Gen 1)
+> **Build:** Unofficial TWRP · Android 12 base · eng build
+> **Verification:** Statically inspected — boot unverified
+
 An unofficial little Android development project, built with curiosity, patience, and plenty of enthusiasm.
 
 Hiii, and welcome!
