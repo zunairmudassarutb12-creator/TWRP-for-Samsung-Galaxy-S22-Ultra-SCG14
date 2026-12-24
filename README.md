@@ -30,6 +30,14 @@ The goal is to explore what SCG14 can handle, how recovery behaves on it, and ma
 
 I'm still learning, still experimenting, still figuring things out, and occasionally getting myself into rather complicated technical situations. But that's part of the fun!
 
+# Tools used for this project
+
+- wsl2 (ubuntu)
+- aosp/twrp minimal tree for android 12
+- custom python device tree extractor
+- magiskboot (static inspection)
+- odin3 + stock scg14 firmware (for flashing/restore)
+
 # A Little Heads-Up!
 
 This is an independent development project and is not affiliated with, endorsed by, or officially supported by Team Win Recovery Project, Samsung, or any related organization.
