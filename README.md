@@ -40,11 +40,11 @@ Just because it compiled doesn't mean it will actually boot or work properly on 
 
 Please don't flash this until someone has actually confirmed it boots and works properly. Your device's safety matters much more than experimenting with an unfinished build!
 
-# a little step-by-step guide (that should work!)
+# A Little Step-By-Step Guide (that should work!)
 
 before we dive in, take a deep breath. you are about to do something very cool, but lets be super clear about one thing first:
 
-## please read this first!
+## Please Read This First!
 
 this tutorial is based on the standard recovery flashing flow for snapdragon s22 ultra devices, adapted for our experimental scg14 build.
 
@@ -52,7 +52,7 @@ the recovery image in this repository is still untested, and i havent been able 
 
 do not flash this if your phone is your daily driver, or if you cannot afford to lose access to it. you are responsible for your own device. if you are curious and patient, reading this guide is great! if you are thinking of actually flashing, please wait until a tester confirms it boots. your devices safety is worth way more than a risky experiment.
 
-# prerequisites (the boring but important stuff)
+# Prerequisites (... the boring but important stuff)
 
 - a windows pc (since i built this using wsl, odin is the natural flashing tool for you)
 - odin3 (the standard samsung flashing utility)
@@ -61,31 +61,31 @@ do not flash this if your phone is your daily driver, or if you cannot afford to
 - oem unlock enabled in developer options, and verified in download mode
 - a full backup of everything you care about (unlocking the bootloader wipes your data)
 
-# step-by-step
+# Step-By-Step
 
-## step 1: convert the image for odin
+## Step 1: convert the image for odin
 odin expects a .tar archive. on linux/wsl, you can do:
 
 tar -cvf recovery.tar recovery.img
 
 (if you are on windows, 7-zip can create a .tar archive too.)
 
-## step 2: unlock the bootloader
+## Step 2: unlock the bootloader
 reboot into download mode (power + volume down + usb cable). on the warning screen, long-press volume up to confirm the unlock. your device will factory reset. let it boot back into one ui once, then power off again.
 
-## step 3: flash the recovery
+## Step 3: flash the recovery
 open odin, put your phone back in download mode, and connect it. load recovery.tar into the ap slot. uncheck auto reboot. hit start. wait for the pass! message.
 
-## step 4: boot directly into recovery
+## Step 4: boot directly into recovery
 this is the crucial part - do not let the phone boot normally, or one ui may overwrite your recovery. immediately after the odin pass, hold power + volume up until the twrp splash screen appears.
 
-## step 5: what to check when you are in
+## Step 5: what to check when you are in
 if it boots, look for:
 - does the twrp interface appear clearly?
 - can you mount /data?
 - does the partition list in recovery.fstab make sense for scg14?
 
-## step 6: if something goes wrong
+## Step 6: if something goes wrong
 if it bootloops or gets stuck, dont panic! boot back into download mode and re-flash your stock firmware from the prerequisite list. thats your safety net.
 
 # Disclaimer & Liability
