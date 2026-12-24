@@ -105,7 +105,7 @@ The developer makes no guarantee that this software will work as intended.
 
 And I can't promise the file is free of corruption or damage either.
 
-I highly suggest you check the sha-256 checksum via 'checksums.txt' to match up with the recovery.img.
+I highly suggest you check the sha-256 checksum via [checksums.txt](./checksums.txt) to match up with the recovery.img.
 
 I also highly suggest you conduct this test on a spare/unused phone. Please don't use this on your daily driver. I warned you.
 
