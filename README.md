@@ -65,6 +65,29 @@ Just because it compiled doesn't mean it will actually boot or work properly on 
 
 Please don't flash this until someone has actually confirmed it boots and works properly. Your device's safety matters much more than experimenting with an unfinished build!
 
+# Disclaimer & Liability
+
+This software is provided "AS IS", without warranties or guarantees of any kind, express or implied.
+
+This is an experimental, unofficial and untested software project. No guarantee is made regarding its functionality, compatibility, reliability or safety.
+
+By downloading or using this software, you acknowledge that:
+
+- You understand that the software is experimental and untested.
+- You are responsible for determining whether it is suitable for your device.
+- You understand the risks associated with modifying your device.
+- You should not use experimental software on a device you cannot afford to lose access to.
+
+The developer makes no guarantee that this software will work as intended.
+
+And I can't promise the file is free of corruption or damage either.
+
+I highly suggest you check the sha-256 checksum via [checksums.txt](https://github.com/zunairmudassarutb12-creator/TWRP-for-Samsung-Galaxy-S22-Ultra-SCG14/releases/download/v0.1.0-untested/checksums.txt) to match up with the recovery.img.
+
+I also highly suggest you conduct this test on a spare/unused phone. Please don't use this on your daily driver. I warned you.
+
+Nothing in this disclaimer excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
+
 # A Little Step-By-Step Guide (that should work!)
 
 before we dive in, take a deep breath. you are about to do something very cool, but lets be super clear about one thing first:
@@ -150,29 +173,6 @@ if it boots, look for:
 
 ## Step 6: if something goes wrong
 if it bootloops or gets stuck, dont panic! boot back into download mode and re-flash your stock firmware from the prerequisite list. thats your safety net.
-
-# Disclaimer & Liability
-
-This software is provided "AS IS", without warranties or guarantees of any kind, express or implied.
-
-This is an experimental, unofficial and untested software project. No guarantee is made regarding its functionality, compatibility, reliability or safety.
-
-By downloading or using this software, you acknowledge that:
-
-- You understand that the software is experimental and untested.
-- You are responsible for determining whether it is suitable for your device.
-- You understand the risks associated with modifying your device.
-- You should not use experimental software on a device you cannot afford to lose access to.
-
-The developer makes no guarantee that this software will work as intended.
-
-And I can't promise the file is free of corruption or damage either.
-
-I highly suggest you check the sha-256 checksum via [checksums.txt](https://github.com/zunairmudassarutb12-creator/TWRP-for-Samsung-Galaxy-S22-Ultra-SCG14/releases/download/v0.1.0-untested/checksums.txt) to match up with the recovery.img.
-
-I also highly suggest you conduct this test on a spare/unused phone. Please don't use this on your daily driver. I warned you.
-
-Nothing in this disclaimer excludes or limits liability where such exclusion or limitation is prohibited by applicable law.
 
 # Development & Acknowledgements
 
