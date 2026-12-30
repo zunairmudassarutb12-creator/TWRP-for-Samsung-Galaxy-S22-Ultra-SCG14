@@ -50,7 +50,7 @@ I'm still learning, still experimenting, still figuring things out, and occasion
 # Tools used for this project
 
 - wsl2 (ubuntu)
-- aosp/twrp minimal tree for android 12
+- aosp/twrp minimal tree for android 15
 - custom python device tree extractor
 - magiskboot (static inspection)
 - odin3 + stock scg14 firmware (for flashing/restore)
